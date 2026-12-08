@@ -1,4 +1,3 @@
-# AI-based-resume-skill-gap-analyser
 # Resume Analyser
 
 A simple beginner-friendly NLP web app built with Streamlit that extracts key details from a resume PDF and predicts the job category using a pre-trained scikit-learn model.
@@ -16,4 +15,3 @@ A simple beginner-friendly NLP web app built with Streamlit that extracts key de
    ```bash
    streamlit run app.py
    ```
-

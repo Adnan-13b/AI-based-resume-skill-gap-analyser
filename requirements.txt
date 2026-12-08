@@ -1,0 +1,5 @@
+# Note: Install the same scikit-learn version that was used in Colab to train resume_model.joblib
+streamlit
+pdfplumber
+scikit-learn
+joblib

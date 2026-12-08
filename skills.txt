@@ -1,0 +1,60 @@
+python
+java
+javascript
+typescript
+html
+css
+react
+angular
+node.js
+django
+flask
+sql
+mysql
+postgresql
+mongodb
+git
+docker
+aws
+azure
+linux
+excel
+power bi
+tableau
+machine learning
+deep learning
+data analysis
+data visualization
+natural language processing
+pandas
+numpy
+scikit-learn
+tensorflow
+rest api
+software testing
+cybersecurity
+communication
+teamwork
+leadership
+problem solving
+time management
+critical thinking
+project management
+agile
+scrum
+sales
+marketing
+digital marketing
+social media
+content writing
+copywriting
+accounting
+financial analysis
+budgeting
+customer service
+client relationship
+human resources
+recruitment
+teaching
+training
+public speaking
